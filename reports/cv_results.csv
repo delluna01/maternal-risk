@@ -1,0 +1,5 @@
+,CV ROC-AUC (mean),CV std,C,class_weight,penalty,criterion,max_depth,min_samples_leaf,max_features,n_estimators,colsample_bytree,learning_rate,min_child_weight,reg_lambda,subsample
+Logistic Regression,0.950141776901483,0.003122272268681268,1.0129,balanced,l1,,,,,,,,,,
+Decision Tree,0.9581345121905442,0.002836413641371748,,,,gini,8,25,,,,,,,
+Random Forest,0.9732486565173936,0.003184953156065498,,balanced_subsample,,,17,2,0.3,291,,,,,
+XGBoost,0.9742378226753272,0.0026662715636428884,,,,,6.0,,,191.0,0.9042,0.0282,2.0,1.0299,0.6488

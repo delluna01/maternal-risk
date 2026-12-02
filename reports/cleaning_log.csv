@@ -1,0 +1,19 @@
+step,column,values_affected,note
+column selection,681 -> 98 columns,583,"removed target, ID, dates, constant columns, post-delivery outcomes, later visits, postnatal blocks, clinician-action columns"
+free text -> flag,specify_current_pregnancy_problems,119,replaced by binary has_current_pregnancy_problem_text
+free text -> flag,medication_or_other_treatments,1022,replaced by binary has_medication_text
+free text -> flag,specify_problems_in_previous_pregnancy_labour_and_puerperium,59,replaced by binary has_prev_problem_text
+free text -> flag,type_of_cognital_malfomation_baby_born_with,6,replaced by binary has_malformation_text
+free text -> flag,specify_allergies,3,replaced by binary has_allergy_text
+text normalisation,all text columns,13711,"strip, lower-case, unify spaces/underscores, fix typos (negastive, ngative, ye, not_appicable)"
+binary encoding,56 columns,56,yes/no -> 1/0 (NaN kept)
+haemoglobin range,hemoglobin_check_result_v1,19,"values outside 3.0-20.0 g/dL (e.g. 137, 80, 25.5) set to NaN, rows kept; dividing by 10 was rejected because the unit cannot be verified"
+BP parsing,blood_pressure_v1,93,'invalid' / 'not_checked' / malformed -> NaN
+BP range,blood_pressure_v1,19,implausible or systolic<=diastolic -> NaN
+vital sign cleaning,body_temperature_v1,0,'not_checked' -> NaN + indicator (2289 rows); implausible -> NaN
+vital sign cleaning,respiratory_rate_v1,7,'not_checked' -> NaN + indicator (2253 rows); implausible -> NaN
+vital sign cleaning,pulse_rate_v1,5,'not_checked' -> NaN + indicator (955 rows); implausible -> NaN
+anthropometry range,weight_kg,0,"outside (25.0, 150.0) -> NaN"
+anthropometry range,weight_kg_v1,14,"outside (25.0, 150.0) -> NaN"
+anthropometry range,height_cm,0,"outside (120.0, 200.0) -> NaN"
+feature engineering,"adolescent_mother, advanced_maternal_age, grand_multipara, short_stature, underweight, obese, bmi, hb_missing, anaemia_who, n_chronic_conditions, n_prev_obstetric_complications, n_psychosocial_risks",12,"age/parity/anthropometry flags, anaemia (WHO), counts of chronic, obstetric and psychosocial risks"
