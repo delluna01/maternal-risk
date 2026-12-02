@@ -27,6 +27,9 @@ OUTCOME_COLS = [
     "immunization_status", "bleeding_during_pregnancy",
     "bleeding_during_delivery", "bleeding_after_delivery",
     "total_antenatal_visits", "other_problems_during_pregnancy",
+    # duplicates of this pregnancy's outcomes (found in the permutation-importance audit):
+    # labour_at_term_1 == "yes" implies labour_at_term == "yes" in every case
+    "labour_at_term_1", "preterm_labour_1",
 ]
 
 # ---------------------------------------------------------------------------
