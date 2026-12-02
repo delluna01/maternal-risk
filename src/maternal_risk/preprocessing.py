@@ -203,7 +203,7 @@ def _engineer(df: pd.DataFrame, log: list) -> pd.DataFrame:
     chronic = ["heart_problems", "hypertension", "diabetes_mellitus", "liver_diseases", "kidney_diseases",
                "tuberculosis", "sickle_cell_or_haematological_disorders", "asthma", "epilepsy", "hiv"]
     df["n_chronic_conditions"] = sum(_col(df, c) for c in chronic); new.append("n_chronic_conditions")
-    prev = ["prior_caesarean_delivery", "prio_forceps_delivery", "prio_vacuum_delivery", "preterm_labour_1",
+    prev = ["prior_caesarean_delivery", "prio_forceps_delivery", "prio_vacuum_delivery",
             "miscarriages_or_abortions", "bleeding_in_previous_pregnancies", "bleeding_in_previous_deliveries",
             "bleeding_in_previous_puerperium", "presence_of_hypertension_in_previous_pregnancies",
             "problems_labour_and_puerperium"]
