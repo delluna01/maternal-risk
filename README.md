@@ -83,4 +83,4 @@ The dataset is published by its authors under CC BY 4.0 (see `data/README.md`). 
 but it is health data: results are for coursework only and the model is **not** a clinical decision tool.
 
 ## Reference
-Mwifunyi, R. et al. (2025) *Dataset for Maternal Health Risks Stratification (MHRS) in Tanzania*. Zenodo. doi:10.5281/zenodo.19116572.
+Mwifunyi, R. et al. (2025) *Dataset for Maternal Health Risks Stratification (MHRS) in Tanzania*. Zenodo. [doi:10.5281/zenodo.19116572.](https://zenodo.org/records/19116572)
