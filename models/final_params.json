@@ -1,0 +1,9 @@
+{
+  "name": "XGBoost",
+  "threshold_recall95": 0.21819999814033508,
+  "params": {
+    "n_estimators": 191, "max_depth": 6, "learning_rate": 0.028180680291847244,
+    "subsample": 0.6488152939379115, "colsample_bytree": 0.9041986740582306,
+    "min_child_weight": 2, "reg_lambda": 1.0299214204601976
+  }
+}
