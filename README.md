@@ -65,7 +65,7 @@ leakage ablation, subgroup bias audit).
 
 **Deployment (Streamlit Community Cloud):** push the repository to GitHub, then *New app* -> repository, branch `main`, main file path `app/Home.py`.
 The app reads `data/raw/*.csv`, `models/final_model.joblib` and `reports/` from the repository, so these must be committed.
-Live app: _add the URL here after deployment_.
+Live app: https://maternal-risk-jjxe65bbksy93hhkeu2ecx.streamlit.app/ 
 
 ## Tests
 ```bash
